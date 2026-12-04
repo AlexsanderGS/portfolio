@@ -5,8 +5,20 @@
   justify-content: center;
 
   width: 100%;
-  padding: 1rem 1rem;
-  padding-top: 60px;
+  padding: 60px 1rem 1rem;
 
-  gap: 8rem;
+  gap: 3.5rem;
+}
+
+.section-divider {
+  width: 85%;
+  height: 2px;
+  border: none;
+  margin: 0 auto;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--text-secondary),
+    transparent
+  );
 }
