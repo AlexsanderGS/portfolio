@@ -15,6 +15,11 @@ section {
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
+  font-family: var(--font-secondary);
+}
+
+h1,
+h2 {
   font-family: var(--font-primary);
 }
 
