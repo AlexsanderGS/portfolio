@@ -226,20 +226,206 @@
       </div>
     </footer>
 
-    <dialog class="projects-modal" aria-labelledby="project-name">
-      <button class="close-modal" type="button">
-        <img src="./src/assets/icons/close-modal-icon.svg" alt="Fechar" />
-      </button>
+    <button command="show-modal" commandfor="projects-modal-id">
+      Abrir modal
+    </button>
+
+    <dialog
+      id="projects-modal-id"
+      class="projects-modal"
+      aria-labelledby="project-name"
+    >
+      <div class="close-modal">
+        <button
+          class="close-modal-btn"
+          type="button"
+          aria-label="Fecha Modal"
+          command="close"
+          commandfor="projects-modal-id"
+        >
+          <img src="./src/assets/icons/close-modal-icon.svg" alt="" />
+        </button>
+      </div>
 
       <div class="modal-content">
         <h2 id="project-name">FichaFit</h2>
 
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa,
-          excepturi quibusdam. Impedit corporis id facere harum porro fuga
-          architecto, ullam, molestias similique tempore perspiciatis aut
-          aliquid corrupti quod assumenda eos?
+          Aplicação web para organizar treinos de academia, cadastrar exercícios
+          e acompanhar a rotina semanal de treinamento. O FichaFit foi
+          desenvolvido com HTML, CSS e JavaScript, com foco em uma interface
+          simples, intuitiva e responsiva. O projeto permite organizar os
+          exercícios de cada dia da semana e gerenciar os treinos diretamente
+          pelo navegador.
         </p>
+
+        <hr class="section-divider" />
+
+        <div class="deploy">
+          <a
+            href="https://ficha-fit-ruddy.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Acessar Aplicação</a
+          >
+        </div>
+
+        <hr class="section-divider" />
+
+        <section class="modal-section">
+          <h3 class="project-titles">Funcionalidades</h3>
+
+          <ul class="project-list">
+            <li>
+              <strong>Cadastro de treinos:</strong>
+              crie treinos informando o nome e o dia da semana.
+            </li>
+            <li>
+              <strong>Cadastro de exercícios:</strong>
+              adicione vários exercícios a um mesmo treino.
+            </li>
+            <li>
+              <strong>Informações dos exercícios:</strong>
+              registre método, séries, repetições, carga e tempo de descanso.
+            </li>
+            <li>
+              <strong>Visualização semanal:</strong>
+              navegue pelos dias da semana e consulte os treinos cadastrados.
+            </li>
+            <li>
+              <strong>Edição de treinos:</strong>
+              atualize as informações de um treino existente.
+            </li>
+            <li>
+              <strong>Gerenciamento de exercícios:</strong>
+              adicione, edite e exclua exercícios.
+            </li>
+            <li>
+              <strong>Exclusão de treinos:</strong>
+              remova treinos cadastrados.
+            </li>
+            <li>
+              <strong>Seleção de data:</strong>
+              navegue pelo calendário para consultar a semana desejada.
+            </li>
+            <li>
+              <strong>Exportação em PDF:</strong>
+              gere uma versão para impressão dos treinos cadastrados.
+            </li>
+            <li>
+              <strong>Armazenamento local:</strong>
+              os dados são salvos no navegador por meio do localStorage.
+            </li>
+            <li>
+              <strong>Layout responsivo:</strong>
+              interface adaptada para diferentes tamanhos de tela.
+            </li>
+          </ul>
+        </section>
+
+        <hr class="section-divider" />
+
+        <section class="used-technologies">
+          <h3 class="project-titles">Tecnologias Utilizadas</h3>
+
+          <ul class="project-list">
+            <li>
+              <strong>HTML5:</strong>
+              estrutura da aplicação.
+            </li>
+            <li>
+              <strong>CSS3:</strong>
+              estilização, layout e responsividade.
+            </li>
+            <li>
+              <strong>JavaScript (ES6+):</strong>
+              lógica da aplicação, manipulação do DOM e eventos.
+            </li>
+            <li>
+              <strong>JavaScript ES Modules:</strong>
+              organização do código em módulos.
+            </li>
+            <li>
+              <strong>Web Storage API (localStorage):</strong>
+              persistência dos treinos no navegador
+            </li>
+            <li>
+              <strong>Git e GitHub:</strong>
+              versionamento e hospedagem do código-fonte.
+            </li>
+            <li>
+              <strong>Vercel:</strong>
+              publicação da aplicação web.
+            </li>
+          </ul>
+        </section>
+
+        <hr class="section-divider" />
+
+        <section class="responsivity">
+          <h3 class="project-titles">Responsividade</h3>
+          <p>
+            A interface foi desenvolvida para se adaptar a diferentes
+            resoluções, considerando:
+          </p>
+
+          <ul class="project-list">
+            <li>Mobile</li>
+            <li>Tablets.</li>
+            <li>Desktops.</li>
+          </ul>
+        </section>
+
+        <hr class="section-divider" />
+
+        <section class="project-objective">
+          <h3 class="project-titles">Objetivo do projeto</h3>
+          <p>
+            O FichaFit foi desenvolvido como projeto prático de aprendizado e
+            aplicação dos fundamentos de desenvolvimento front-end.
+          </p>
+          <p>Durante o desenvolvimento, foram trabalhados conceitos como:</p>
+
+          <ul class="project-list">
+            <li>Estruturação de páginas com HTML.</li>
+            <li>Estilização e responsividade com CSS.</li>
+            <li>Manipulação do DOM.</li>
+            <li>Eventos e interação com o usuário.</li>
+            <li>Arrays e objetos em JavaScript.</li>
+            <li>Organização de código com módulos.</li>
+            <li>Persistência de dados com localStorage.</li>
+            <li>Versionamento com Git e GitHub.</li>
+            <li>Publicação de aplicações web.</li>
+          </ul>
+        </section>
+
+        <hr class="section-divider" />
+
+        <section class="next-steps">
+          <h3 class="project-titles">Próximos passos</h3>
+          <p>O projeto poderá evoluir futuramente com funcionalidades como:</p>
+
+          <ul class="project-list">
+            <li>Banco de dados remoto.</li>
+            <li>Autenticação de usuários.</li>
+            <li>Sincronização dos treinos entre dispositivos.</li>
+            <li>Histórico de evolução de cargas.</li>
+            <li>Acompanhamento de desempenho.</li>
+          </ul>
+        </section>
+
+        <hr class="section-divider" />
+
+        <div class="project-author">
+          <p>Desenvolvido por Alexsander Galvão.</p>
+          <a
+            href="https://github.com/AlexsanderGS"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+        </div>
       </div>
     </dialog>
   </body>
