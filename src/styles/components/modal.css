@@ -1,0 +1,76 @@
+.projects-modal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 90%;
+  max-width: 600px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: #292929;
+  color: var(--text-primary);
+
+  padding: 1.5rem;
+
+  gap: 1.6rem;
+}
+
+.projects-modal:not([open]) {
+  display: none;
+}
+
+.projects-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.close-modal {
+  display: flex;
+  flex-direction: row;
+  align-self: flex-end;
+}
+
+.close-modal-btn {
+  width: 38px;
+  height: 38px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: var(--text-secondary);
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 0.5rem;
+  gap: 1rem;
+}
+
+.modal-content h2 {
+  font-size: 2.3rem;
+  font-weight: 600;
+}
+
+.modal-content p {
+  font-size: 0.9rem;
+  font-weight: 200;
+  text-align: start;
+  line-height: 1.3;
+}
+
+.project-titles {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.project-infos {
+  display: list-item;
+  list-style-type: disc;
+  list-style-position: inside;
+
+  align-items: center;
+}
