@@ -39,3 +39,53 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+@keyframes page-entry {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profile,
+.about,
+.portfolio,
+.contact,
+.footer {
+  animation: page-entry 0.8s ease both;
+}
+
+.profile {
+  animation-delay: 0.15s;
+}
+
+.about {
+  animation-delay: 0.35s;
+}
+
+.portfolio {
+  animation-delay: 0.45s;
+}
+
+.contact {
+  animation-delay: 0.55s;
+}
+
+.footer {
+  animation-delay: 0.7s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile,
+  .about,
+  .portfolio,
+  .contact,
+  .footer {
+    animation: none;
+  }
+}
