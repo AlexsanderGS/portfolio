@@ -1,5 +1,6 @@
 /* TABLET 768PX */
 @media screen and (min-width: 768px) {
+  /* Header */
   .header nav ul {
     gap: 1.7rem;
   }
@@ -8,6 +9,7 @@
     font-size: 1.5rem;
   }
 
+  /* Profile */
   .profile {
     display: flex;
     flex-direction: row;
@@ -33,5 +35,41 @@
   .profile-infos .profile-description {
     font-size: 1.2rem;
     font-weight: 200;
+  }
+
+  /* About */
+  .about {
+    gap: 2rem;
+  }
+
+  .about-infos {
+    max-width: 850px;
+    margin-inline: auto;
+  }
+
+  .about-infos .about-description {
+    font-size: 1.1rem;
+    line-height: 1.4;
+  }
+
+  .about-technologies {
+    gap: 0.6rem;
+  }
+
+  .technologies-icons {
+    gap: 1.1rem;
+  }
+
+  .technologies-icons img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .about h3 {
+    font-size: 1.7rem;
+  }
+
+  .about p {
+    font-size: 1rem;
   }
 }
