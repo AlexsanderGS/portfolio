@@ -24,12 +24,22 @@
 
     <main class="main-section">
       <section class="profile" id="home">
-        <div class="profile-pic">
+        <picture class="profile-pic">
+          <source
+            media="(min-width: 1024px)"
+            srcset="./src/assets/images/profile-desktop.png"
+          />
+
+          <source
+            media="(min-width: 768px)"
+            srcset="./src/assets/images/profile-tablet.png"
+          />
+
           <img
             src="./src/assets/images/profile-mobile.png"
             alt="Foto de perfil"
           />
-        </div>
+        </picture>
 
         <div class="profile-infos">
           <h1 class="profile-name">Alexsander <span>Galvão</span></h1>
