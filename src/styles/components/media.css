@@ -7,4 +7,31 @@
   .header nav ul li a {
     font-size: 1.5rem;
   }
+
+  .profile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .profile-pic img {
+    width: 320px;
+    height: 320px;
+
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .profile-infos .profile-name {
+    font-size: 2.5rem;
+  }
+
+  .profile-infos .profile-description {
+    font-size: 1.2rem;
+    font-weight: 200;
+  }
 }
