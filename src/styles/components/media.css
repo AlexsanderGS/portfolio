@@ -136,4 +136,23 @@
   .contact-list .list-item-contact:last-child {
     grid-column: 2 / 4;
   }
+
+  /* Footer */
+  .footer-links {
+    gap: 1.3rem;
+  }
+
+  .social-links {
+    gap: 1.3rem;
+  }
+
+  .social-links a img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .footer-infos {
+    font-size: 1rem;
+    border-top: 2px solid #454545;
+  }
 }
