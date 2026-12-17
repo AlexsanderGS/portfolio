@@ -72,4 +72,29 @@
   .about p {
     font-size: 1rem;
   }
+
+  /* Portfolio */
+  .portfolio {
+    gap: 1.5rem;
+  }
+
+  .project-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .project-card {
+    height: 400px;
+  }
+
+  .project-card .project-name {
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+
+  .project-card .project-description {
+    font-size: 1.2rem;
+    font-weight: 200;
+  }
 }
