@@ -155,4 +155,35 @@
     font-size: 1rem;
     border-top: 2px solid #454545;
   }
+
+  /* MODAL */
+  .projects-modal {
+    max-width: 768px;
+  }
+
+  .close-modal-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .modal-header {
+    gap: 1rem;
+  }
+
+  .modal-header h2 {
+    font-size: 2.5rem;
+  }
+
+  .modal-header p {
+    font-size: 1.2rem;
+    font-weight: 200;
+  }
+
+  .projects-modal a {
+    font-size: 1.3rem;
+  }
+
+  .project-titles {
+    font-size: 2rem;
+  }
 }
