@@ -186,121 +186,121 @@
   .project-titles {
     font-size: 2rem;
   }
+}
 
-  /* DESKTOP 1024px */
-  @media screen and (min-width: 1024px) {
-    /* HEADER */
-    .header nav ul {
-      gap: 1.8rem;
-    }
+/* DESKTOP 1024px */
+@media screen and (min-width: 1024px) {
+  /* HEADER */
+  .header nav ul {
+    gap: 1.8rem;
+  }
 
-    .header nav ul li a {
-      font-size: 1.6rem;
-    }
+  .header nav ul li a {
+    font-size: 1.6rem;
+  }
 
-    /* PROFILE */
-    .profile {
-      display: flex;
-      flex-direction: row;
-      justify-content: space-evenly;
+  /* PROFILE */
+  .profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
 
-      width: 100%;
-      max-width: 1200px;
+    width: 100%;
+    max-width: 1200px;
 
-      margin-inline: auto;
-      gap: 3rem;
-    }
+    margin-inline: auto;
+    gap: 3rem;
+  }
 
-    .profile-pic img {
-      width: 360px;
-      height: 360px;
-    }
+  .profile-pic img {
+    width: 360px;
+    height: 360px;
+  }
 
-    .profile-infos .profile-name {
-      font-size: 2.8rem;
-    }
+  .profile-infos .profile-name {
+    font-size: 2.8rem;
+  }
 
-    .profile-infos .profile-description {
-      font-size: 1.4rem;
-    }
+  .profile-infos .profile-description {
+    font-size: 1.4rem;
+  }
 
-    /* ABOUT */
-    .about {
-      display: flex;
-      flex-direction: column;
-      align-items: start;
-      justify-content: start;
+  /* ABOUT */
+  .about {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
 
-      width: 100%;
-      max-width: none;
+    width: 100%;
+    max-width: none;
 
-      gap: 3rem;
-    }
+    gap: 3rem;
+  }
 
-    .about-infos {
-      display: flex;
-      align-items: start;
-      justify-content: start;
+  .about-infos {
+    display: flex;
+    align-items: start;
+    justify-content: start;
 
-      width: 100%;
-      max-width: none;
-    }
+    width: 100%;
+    max-width: none;
+  }
 
-    .about-infos .about-title {
-      font-size: 2.1rem;
-    }
+  .about-infos .about-title {
+    font-size: 2.1rem;
+  }
 
-    .about-infos .about-description {
-      font-size: 1.2rem;
-      line-height: 1.5;
-    }
+  .about-infos .about-description {
+    font-size: 1.2rem;
+    line-height: 1.5;
+  }
 
-    .about-technologies {
-      gap: 0.5rem;
-    }
+  .about-technologies {
+    gap: 0.5rem;
+  }
 
-    .technologies-icons {
-      gap: 1.3rem;
-    }
+  .technologies-icons {
+    gap: 1.3rem;
+  }
 
-    .technologies-icons img[hidden] {
-      display: none;
-    }
+  .technologies-icons img[hidden] {
+    display: none;
+  }
 
-    .technologies-icons img {
-      width: 36px;
-      height: 36px;
-    }
+  .technologies-icons img {
+    width: 36px;
+    height: 36px;
+  }
 
-    .about h3 {
-      font-size: 1.8rem;
-    }
+  .about h3 {
+    font-size: 1.8rem;
+  }
 
-    .about p {
-      font-size: 1.2rem;
-    }
+  .about p {
+    font-size: 1.2rem;
+  }
 
-    /* PORTFOLIO */
-    .portfolio {
-      width: 100%;
-      max-width: 1700px;
-      margin-inline: auto;
+  /* PORTFOLIO */
+  .portfolio {
+    width: 100%;
+    max-width: 1700px;
+    margin-inline: auto;
 
-      gap: 2rem;
-    }
+    gap: 2rem;
+  }
 
-    .projects {
-      font-size: 2.3rem;
-    }
+  .projects {
+    font-size: 2.3rem;
+  }
 
-    .project-list {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
+  .project-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
 
-    .project-card {
-      height: 340px;
-    }
+  .project-card {
+    height: 340px;
   }
 }
